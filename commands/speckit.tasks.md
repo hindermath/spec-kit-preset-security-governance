@@ -5,6 +5,9 @@ Before continuing, apply the Security Governance preset:
 - include evidence-production tasks under `docs/security/`
 - avoid leaving secure-development work as undocumented assumptions
 
+DE: Vergleiche Beobachtung und Freigabe. Halte ungeklärte Nebenwirkungen nach jedem Versuch offen. Nutze `toolRunId` im `security-checklist-template` je Versuch.
+EN: Compare observations with approvals. Keep unresolved effects open after each attempt. Use `toolRunId` in `security-checklist-template` per attempt.
+
 {CORE_TEMPLATE}
 
 Audit-ready evidence requirement:

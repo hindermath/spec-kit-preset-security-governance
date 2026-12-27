@@ -34,6 +34,51 @@
 - Primary language(s):
 - Frameworks involved:
 
+## Externe Werkzeuge / External tools
+
+Prüfe für jedes beteiligte Werkzeug den gesamten Lauf. Trage je Zeile den
+Sollzustand, die Beobachtung und einen bereinigten Beleg ein. Kennzeichne
+nicht anwendbare Punkte als `N/A` mit Grund. Fehlende Beobachtungen bleiben
+`Open` mit verantwortlicher Person, nächstem Schritt und Prüftermin.
+
+Review the entire run for each tool involved. Record expectations, actual
+observations and a sanitized evidence reference in each row. Mark inapplicable
+items `N/A` with a reason. Missing observations stay `Open` with an owner,
+next action and review date.
+
+| Feld / Field | Inhalt / What to record | Beleg / Evidence |
+|---|---|---|
+| `toolRunId`, `toolVersion` | Auftrag, Versuch, Zweck, Werkzeug und Version / Request, attempt, purpose, tool and version | |
+| `mainProcess` | Ergebnis und Exitcode / Outcome and exit code | |
+| `helperProcesses` | Gestartete Hilfsprogramme und verbleibende Prozesse / Helpers started and processes still running | |
+| `profile` | Verwendetes Profil, Schreibbereiche und Trennung vom Benutzerkonto / Profile, writable areas and user account isolation | |
+| `allowedConnections` | Vorab erlaubte Ziele und Verbindungsarten / Approved destinations and connection types before execution | |
+| `observedConnections` | Tatsächliche Verbindungen aller beteiligten Prozesse / Actual connections of all participating processes | |
+| `sideEffects` | Dateien, Einstellungen und weitere Auswirkungen / Files, settings and other effects | |
+| `exceptionScope` | Freigebende Stelle, Beleg, Zweck, Grenzen, Lauf-ID und Ende der Ausnahme / Authority, evidence, purpose, limits, run ID and expiry | |
+| `priorFindings` | Frühere Befunde, jeweiliger Status und Klärungsbeleg / Earlier findings, individual status and resolution evidence | |
+
+Prüfe den Hauptprozess und seine Hilfsprozesse getrennt. Jede offene Zeile
+hält die Werkzeugbewertung offen. Eine Ausnahme gilt ausschließlich für
+den genehmigten Zweck, Umfang und Lauf. Bewahre frühere Befunde bei einem
+neuen Versuch. Ein erfolgreicher Folgelauf klärt sie allein nicht.
+
+Evaluate the main process and helpers separately. Any open row keeps the
+tool review open. An exception applies only to its authorized purpose,
+scope and run. Preserve prior findings on retry. A successful retry alone
+cannot close them.
+
+| Beispiel / Example | Ergebnis der Werkzeugprüfung / Tool review |
+|---|---|
+| Hauptprozess erfolgreich, Hilfsprozess ungeklärt / Main succeeded, helper unresolved | `Open` |
+| Wiederholung erfolgreich, früherer Befund offen / Retry succeeded, prior finding unresolved | `Open` |
+| Zweck, Umfang oder Lauf weicht ab / Purpose, scope or run changed | `Open` |
+| Alle anwendbaren Punkte belegt und erfüllt / All applicable checks evidenced and met | `OK` |
+
+`OK` gilt nur für die Werkzeugprüfung. Persönliche Abnahme, Veröffentlichung
+und Bereinigung brauchen eigene Entscheidungen. / `OK` covers the tool review
+alone. Acceptance, publication and cleanup require separate decisions.
+
 ## Generic Code-Review Checks
 
 - Input validation reviewed

@@ -77,3 +77,6 @@ Use regulatory-applicability-template as the index and link
 gdpr-applicability-template, ai-act-applicability-template,
 cra-applicability-template, nis2-applicability-template and
 dora-applicability-template where relevant. An unfilled record is not evidence.
+
+DE: Bestimme Zweck und Umfang externer Werkzeuge sowie zulässige Nebenwirkungen. Nutze `toolRunId` im `security-checklist-template` je Versuch.
+EN: Define the purpose and scope of external tools and permitted side effects. Use `toolRunId` in `security-checklist-template` per attempt.

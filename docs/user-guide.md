@@ -87,6 +87,12 @@ Fehlt ein Command oder eine Vorlage, zuerst preset info und das unten verlinkte 
 
 Diese Sprach- und Zugänglichkeitsrunde zielt auf CEFR B2 und anwendbare WCAG 2.2 AA. Statische Tests bescheinigen das Ziel nicht. Nicht tatsächlich ausgeführte Screenreader-, Braille- und Nutzendentests bleiben ungeprüft.
 
+Dokumentiere bei externen Werkzeugen den Hauptprozess und seine
+Hilfsprogramme im `security-checklist-template`. Vergleiche Profil,
+Verbindungen und Nebenwirkungen mit dem freigegebenen Umfang. Verwende
+pro Versuch eine eigene `toolRunId`. Ein ungeklärter Hilfsprozess bleibt
+auch bei erfolgreicher Wiederholung `Open`. Übertrage keine Ausnahme.
+
 <a id="references"></a>
 
 ## Vorlagen und Vertiefung

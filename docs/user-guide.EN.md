@@ -85,6 +85,11 @@ If a command or template is missing, inspect preset info and the manifest below.
 
 This language/accessibility pass targets CEFR B2 and applicable WCAG 2.2 AA. Static tests do not certify that target. Screen-reader, Braille and representative-user tests not actually performed remain unverified.
 
+Use `security-checklist-template` to record external tools and their
+helpers. Compare profiles, connections and side effects with the approved
+scope. Give each attempt its own `toolRunId`. An unresolved helper stays
+`Open` even after a successful retry. Never carry exceptions forward.
+
 <a id="references"></a>
 
 ## Templates and deeper reference

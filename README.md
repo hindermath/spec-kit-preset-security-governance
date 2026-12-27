@@ -302,6 +302,19 @@ be referenced from planning artifacts.
 - Training/reference projects require separately justified decisions for
   product, development tooling and operating organisation; no blanket N/A.
 
+## Werkzeugprüfung / Tool review
+
+Dokumentiere bei externen Werkzeugen den Hauptprozess und seine
+Hilfsprogramme im `security-checklist-template`. Vergleiche Profil,
+Verbindungen und Nebenwirkungen mit dem freigegebenen Umfang. Verwende
+pro Versuch eine eigene `toolRunId`. Ein ungeklärter Hilfsprozess bleibt
+auch bei erfolgreicher Wiederholung `Open`. Übertrage keine Ausnahme.
+
+Use `security-checklist-template` to record external tools and their
+helpers. Compare profiles, connections and side effects with the approved
+scope. Give each attempt its own `toolRunId`. An unresolved helper stays
+`Open` even after a successful retry. Never carry exceptions forward.
+
 ## Prüfung / Verification
 
 ```bash
