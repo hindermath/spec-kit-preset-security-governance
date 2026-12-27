@@ -1,6 +1,6 @@
 {
   "id": "security-governance",
-  "version": "0.7.5",
+  "version": "0.7.6",
   "priority": 10,
   "readers": [
     "docs/user-guide.md",

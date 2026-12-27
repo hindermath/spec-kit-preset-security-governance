@@ -1,10 +1,10 @@
 # Nutzungsleitfaden: security-governance
 
-<!-- current-package: 0.7.5 -->
+<!-- current-package: 0.7.6 -->
 
-Paketkennung: **v0.7.5**. [Vorbereitung und Veröffentlichungsgrenze](release-0.7.5-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
+Paketkennung: **v0.7.6**. [Vorbereitung und Veröffentlichungsgrenze](release-0.7.6-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
 
-<span lang="en">Package identity: v0.7.5. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
+<span lang="en">Package identity: v0.7.6. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
 
 [Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](release-0.7.3-validation.md).
 
@@ -86,6 +86,12 @@ Ein fehlender Scanner ist kein bestandener Test. Eine offene Rechtsfrage benöti
 Fehlt ein Command oder eine Vorlage, zuerst preset info und das unten verlinkte Manifest prüfen. Mindestwerkzeuge und aktive Installation prüfen. Unklarheit mit der Betreuung klären; weder Policy ändern, Validatoren abschalten noch einen nicht ausgeführten Test behaupten. Eine Schutzsperre bleibt eine Sperre.
 
 Diese Sprach- und Zugänglichkeitsrunde zielt auf CEFR B2 und anwendbare WCAG 2.2 AA. Statische Tests bescheinigen das Ziel nicht. Nicht tatsächlich ausgeführte Screenreader-, Braille- und Nutzendentests bleiben ungeprüft.
+
+Dokumentiere bei externen Werkzeugen den Hauptprozess und seine
+Hilfsprogramme im `security-checklist-template`. Vergleiche Profil,
+Verbindungen und Nebenwirkungen mit dem freigegebenen Umfang. Verwende
+pro Versuch eine eigene `toolRunId`. Ein ungeklärter Hilfsprozess bleibt
+auch bei erfolgreicher Wiederholung `Open`. Übertrage keine Ausnahme.
 
 <a id="references"></a>
 

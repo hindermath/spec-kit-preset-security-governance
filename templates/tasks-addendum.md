@@ -62,3 +62,6 @@ Use regulatory-applicability-template as the index and link
 gdpr-applicability-template, ai-act-applicability-template,
 cra-applicability-template, nis2-applicability-template and
 dora-applicability-template where relevant. An unfilled record is not evidence.
+
+DE: Vergleiche Beobachtung und Freigabe. Halte ungeklärte Nebenwirkungen nach jedem Versuch offen. Nutze `toolRunId` im `security-checklist-template` je Versuch.
+EN: Compare observations with approvals. Keep unresolved effects open after each attempt. Use `toolRunId` in `security-checklist-template` per attempt.

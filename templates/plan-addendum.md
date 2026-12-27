@@ -64,3 +64,6 @@ Use regulatory-applicability-template as the index and link
 gdpr-applicability-template, ai-act-applicability-template,
 cra-applicability-template, nis2-applicability-template and
 dora-applicability-template where relevant. An unfilled record is not evidence.
+
+DE: Plane Nachweise für Hilfsprozesse, Profile und erlaubte Verbindungen vor dem Lauf. Nutze `toolRunId` im `security-checklist-template` je Versuch.
+EN: Plan evidence for helpers, profiles and allowed connections before execution. Use `toolRunId` in `security-checklist-template` per attempt.

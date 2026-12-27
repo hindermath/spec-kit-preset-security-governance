@@ -39,7 +39,7 @@ function Assert-RegulatoryExample {
     # Fixture structure only: applicability decisions are reviewed inputs, never inferred.
 }
 $manifest = [IO.File]::ReadAllText((Join-Path $PackageRoot 'preset.yml'))
-Assert-RegulatoryText $manifest 'version: "0.7.5"' 'manifest'
+Assert-RegulatoryText $manifest 'version: "0.7.6"' 'manifest'
 # DE: Der Community-Validator braucht eine direkt auswertbare Release-Zeile.
 # EN: The community verifier needs a directly parseable release command.
 $version = [regex]::Match($manifest, '(?m)^\s+version:\s*"([^"\s]+)"').Groups[1].Value
@@ -141,3 +141,25 @@ $rejected = $false
 try { Assert-RegulatoryText ($cra.Replace('14 days after','')) '14 days after' 'mutated CRA' } catch { $rejected = $true }
 if (-not $rejected) { throw 'Contract removal was not detected' }
 Write-Output 'PASS: structural contract, six reviewed-input examples and nine negative regressions; no legal approval.'
+
+# Prüfe die auslieferbaren Oberflächen und ein Beispiel mit offenem Hilfsprozess.
+# Check the delivered surfaces and a successful main process with an open helper.
+$toolChecklist = [IO.File]::ReadAllText((Join-Path $PackageRoot 'templates/security-checklist-template.md'))
+foreach ($field in @('toolRunId','toolVersion','mainProcess','helperProcesses','profile','allowedConnections',
+        'observedConnections','sideEffects','exceptionScope','priorFindings')) {
+    Assert-RegulatoryText $toolChecklist ('`' + $field + '`') 'external tool checklist'
+}
+foreach ($phase in @('specify','plan','tasks')) {
+    $source = [IO.File]::ReadAllText((Join-Path $PackageRoot "commands/speckit.$phase.md"))
+    Assert-RegulatoryText $source 'toolRunId' "external tool contract in $phase"
+    Assert-RegulatoryText $source 'security-checklist-template' "external tool checklist in $phase"
+}
+# Die Beispiele selbst sind Teil der ausgelieferten Entscheidungstabelle.
+# Exercise the shipped decision table, without duplicating it in a test-only evaluator.
+foreach ($example in @('Main succeeded, helper unresolved','Retry succeeded, prior finding unresolved',
+        'Purpose, scope or run changed','All applicable checks evidenced and met')) {
+    $expected = if ($example.StartsWith('All applicable')) { 'OK' } else { 'Open' }
+    $pattern = '(?m)^\| .* / ' + [regex]::Escape($example) + ' \| `' + $expected + '` \|\r?$'
+    if ([regex]::Matches($toolChecklist, $pattern).Count -ne 1) { throw "Invalid tool decision for $example" }
+}
+'PASS: external tool evidence surfaces and four scoped decisions'

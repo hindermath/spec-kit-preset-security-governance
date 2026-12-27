@@ -5,6 +5,9 @@ Before continuing, apply the Security Governance preset:
 - plan dependency and supply-chain evidence updates where relevant
 - surface security review checkpoints instead of leaving them implicit
 
+DE: Plane Nachweise für Hilfsprozesse, Profile und erlaubte Verbindungen vor dem Lauf. Nutze `toolRunId` im `security-checklist-template` je Versuch.
+EN: Plan evidence for helpers, profiles and allowed connections before execution. Use `toolRunId` in `security-checklist-template` per attempt.
+
 {CORE_TEMPLATE}
 
 Audit-ready evidence requirement:

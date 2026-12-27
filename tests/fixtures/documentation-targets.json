@@ -2,7 +2,7 @@
   "purpose": "Test-only candidate documentation cohort; not an installation matrix, release claim or consumer source lock.",
   "presets": {
     "security-governance": {
-      "version": "0.7.5",
+      "version": "0.7.6",
       "priority": 10
     },
     "secure-development-assurance-governance": {
