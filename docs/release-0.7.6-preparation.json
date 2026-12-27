@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "presetId": "security-governance",
+  "packageVersion": "0.7.6",
+  "historicalPublicationVersion": "0.7.3",
+  "candidate_status": "Prepared",
+  "release_status": "NotEstablishedAtPreparation",
+  "sourceCommit": "3e07533152099a7597e8f9fabe007a603d36323d",
+  "previousReleaseVersion": "0.7.5",
+  "externalPublicationEvidence": "https://github.com/hindermath/spec-kit-preset-security-governance/releases/tag/v0.7.6",
+  "runtimeChanged": false,
+  "generatorSchemaChanged": false,
+  "changeKind": "ExternalToolEvidenceContract",
+  "authorizationReference": "Requested generic workflow improvements and package metadata for review in PR #18. No merge, publication, installation or rollout approval.",
+  "preparedAt": "2026-12-27T00:10:01.971907+00:00",
+  "commandsChanged": true,
+  "authorizationScope": "SourcePullRequestOnly"
+}

@@ -1,10 +1,10 @@
 # Security Governance Preset
 
-<!-- current-package: 0.7.5 -->
+<!-- current-package: 0.7.6 -->
 
-Paketkennung: **v0.7.5**. [Vorbereitung und Veröffentlichungsgrenze](docs/release-0.7.5-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
+Paketkennung: **v0.7.6**. [Vorbereitung und Veröffentlichungsgrenze](docs/release-0.7.6-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
 
-<span lang="en">Package identity: v0.7.5. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
+<span lang="en">Package identity: v0.7.6. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
 
 [Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](docs/release-0.7.3-validation.md).
 
@@ -185,7 +185,7 @@ role.*
 
 ## Installation / Installation
 
-### Veröffentlichter Tag / Published Tag
+### Tag-ZIP nach Freigabe / Tag archive after publication
 
 v0.7.1 bindet den Installationsbefehl direkt auswertbar auf einer Zeile an
 das aktuelle Tag-ZIP. Der regulatorische Inhalt bleibt gegenueber v0.7.0
@@ -196,8 +196,14 @@ Release- und Integrationsnachweise sind getrennt. Siehe
 Regulatory content is unchanged from v0.7.0. Historical tags and archives
 remain immutable; release and consumer integration evidence remain separate.*
 
+Verwende diesen Befehl erst nach Veröffentlichung und Archivprüfung von
+v0.7.6. Verwende bis dahin für lokale Tests den Entwicklungs-Checkout.
+
+Use this command once v0.7.6 is published and its archive verified.
+Until then, use the development checkout for local tests.
+
 ```bash
-specify preset add --from https://github.com/hindermath/spec-kit-preset-security-governance/archive/refs/tags/v0.7.5.zip --priority 10
+specify preset add --from https://github.com/hindermath/spec-kit-preset-security-governance/archive/refs/tags/v0.7.6.zip --priority 10
 specify preset info security-governance
 ```
 
