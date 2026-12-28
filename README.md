@@ -1,32 +1,34 @@
-# Security Governance Preset
+# Security Governance
 
 <!-- current-package: 0.7.6 -->
 
-Paketkennung: **v0.7.6**. [Vorbereitung und Veröffentlichungsgrenze](docs/release-0.7.6-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
+[Anleitung auf Deutsch](docs/user-guide.md) · [English overview](README.EN.md) · [English guide](docs/user-guide.EN.md)
 
-<span lang="en">Package identity: v0.7.6. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
+Kläre, welche Sicherheitsregeln für dein Projekt gelten.
 
-[Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](docs/release-0.7.3-validation.md).
+<a id="preset-start"></a>
 
-Der unten verlinkte Basispaket-Nachweis bleibt historisch; dieses Paket nimmt die Quellenkorrekturen als neue Version auf.
+## Einstieg / Getting started
 
-<span lang="en">The linked base-package evidence remains historical; this package includes the source corrections as a new version.</span>
+**v0.7.6** · Spec Kit `>=0.8.0` · Priorität / Priority **10**
 
-**Leserpfad / Reader path:** [Deutsch: Einstieg, Begriffe und Fehlerhilfe](docs/user-guide.md) · [English: start, terms and troubleshooting](docs/user-guide.EN.md).
+1. Öffne den Hauptordner deines Spec-Kit-Projekts mit `.specify`. Prüfe den Pfad mit `Get-Location` in PowerShell 7 oder `pwd` in Bash.
+2. Prüfe mit `specify preset list`, was bereits installiert ist. Wenn das Preset aufgelistet ist, vergleiche die Ausgabe von `specify preset info security-governance` mit der [Paketbeschreibung](preset.yml).
+3. Fehlt das Preset, prüfe die Voraussetzungen und das freigegebene Archiv vor der [Installation](#preset-install). Ist es vorhanden, beginne mit dem [Beispiel](docs/user-guide.md#example).
 
-Historisches Basispaket **v0.7.3**. Der [Release-Stand](https://github.com/hindermath/spec-kit-preset-security-governance/releases) wird getrennt geprüft; ein Commit auf main ist noch keine Veröffentlichung oder Installation.
+[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-security-governance/releases/tag/v0.7.6) · [Versionshinweise v0.7.6](docs/release-0.7.6-validation.md) · [Früherer Nachweis v0.7.3](docs/release-0.7.3-validation.md)
 
-*Historical base package v0.7.3. The release page records actual publication separately; a main-branch commit is not publication or installation.*
+**English**
 
+Find out which security rules apply to your project. Start in the project folder containing `.specify`. Check `specify preset list` before installing. [Follow the English instructions](README.EN.md) or [try the example](docs/user-guide.EN.md#example).
 
-Patch **0.7.3** liefert die verbesserte zweisprachige Einstiegs- und
-Kompositionsdokumentation. Verhalten und Berechtigungsgrenzen bleiben erhalten.
-[Release-Nachweis / Release record](docs/release-0.7.3-validation.md).
+## Technische Referenz / Technical reference
 
-*Patch 0.7.3 packages the improved bilingual getting-started and composition
-guide. Behavior and authority boundaries remain unchanged.*
+Versionsangaben zu früheren Änderungen gelten für den jeweils genannten Stand. Das Paket und die installierte Version können voneinander abweichen.
 
-Version: `0.7.4`
+Earlier changes apply to the versions named there. Your installation may differ from this package.
+
+Version: `0.7.6`
 Status: Veröffentlichung über die Release-Seite prüfen / verify publication on the release page
 Priority: `10`
 Requires: Spec-Kit `>=0.8.0` (uses the `wrap` and `append` composition
@@ -185,22 +187,13 @@ role.*
 
 ## Installation / Installation
 
+<a id="preset-install"></a>
+
 ### Tag-ZIP nach Freigabe / Tag archive after publication
 
-v0.7.1 bindet den Installationsbefehl direkt auswertbar auf einer Zeile an
-das aktuelle Tag-ZIP. Der regulatorische Inhalt bleibt gegenueber v0.7.0
-unveraendert. Historische Tags und Archive bleiben unveraendert;
-Release- und Integrationsnachweise sind getrennt. Siehe
-[Patch-Nachweis](docs/release-0.7.1-validation.md).
-*v0.7.1 binds the one-line installation command to its exact tag archive.
-Regulatory content is unchanged from v0.7.0. Historical tags and archives
-remain immutable; release and consumer integration evidence remain separate.*
+Prüfe das veröffentlichte Archiv für v0.7.6 vor der Installation. Der [frühere Nachweis für v0.7.1](docs/release-0.7.1-validation.md) gilt nur für die damalige Version.
 
-Verwende diesen Befehl erst nach Veröffentlichung und Archivprüfung von
-v0.7.6. Verwende bis dahin für lokale Tests den Entwicklungs-Checkout.
-
-Use this command once v0.7.6 is published and its archive verified.
-Until then, use the development checkout for local tests.
+Check the published archive for v0.7.6 before installing. The earlier record covers v0.7.1 only.
 
 ```bash
 specify preset add --from https://github.com/hindermath/spec-kit-preset-security-governance/archive/refs/tags/v0.7.6.zip --priority 10
