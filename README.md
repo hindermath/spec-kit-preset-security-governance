@@ -430,3 +430,19 @@ EN: v0.7.0 adds four portable records and precise CRA screening without
 changing existing commands or granting compliance approval.
 
 [Quellen, Grenzen und Tests / Sources, boundaries and tests](docs/regulatory-evidence-contract.md).
+
+## Einsatz und Feldtests / Practical use and field testing
+
+- **Praktischer Einsatz** — [TuiVision][practice-1] und [Agent Operations Cockpit][practice-2] führen v0.7.5 als aktiviert.
+- **Feldtest** — [Szenario A][practice-field] (`Partial`) mit C# auf macOS 27.2, .NET SDK 11.0.100, `LocalImplementation`. Der Bericht nennt lokale Sicherheitsprüfungen für einzelne Features.
+- **Kontinuierliche Verbesserung** — Offene externe Prüfpunkte sollten im Folgebericht einzeln mit Ergebnis oder Restfrage erscheinen.
+- **Aussagegrenzen** — Die Register belegen die Installation. Szenario A nennt keine getestete Preset-Version. Eine Sicherheitszertifizierung oder vollständige Abnahme ist damit nicht belegt.
+
+- **Practical use** — [TuiVision][practice-1] and [Agent Operations Cockpit][practice-2] list v0.7.5 as enabled.
+- **Field testing** — [Scenario A][practice-field] (`Partial`) with C# on macOS 27.2, .NET SDK 11.0.100, `LocalImplementation`. The report records local security reviews for individual features.
+- **Continuous improvement** — External follow-ups remain open. The next report should list each result or remaining question.
+- **Evidence boundaries** — The registries establish installation. Scenario A does not identify the tested preset version. Security certification and full acceptance remain unverified.
+
+[practice-1]: https://github.com/hindermath/TuiVision/blob/756eedb00bfc99cc9907bf55cd0a74c7bca60ffb/.specify/presets/.registry
+[practice-2]: https://github.com/hindermath/agent-operations-cockpit/blob/1d5d9e73a3ab9d1b3fa81858389ed20185b56e47/.specify/presets/.registry
+[practice-field]: https://github.com/hindermath/home-baseline/blob/13e2a2aea8d8a602f99ba8fcbbebb72129aa4f6b/docs/runbooks/preset-e2e/evidence/scenario-a-mac-b-csharp.md#evidence-scoped-reviews
