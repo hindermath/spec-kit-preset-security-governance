@@ -1,53 +1,58 @@
-# User guide: security-governance
+# Security Governance – User guide
 
 <!-- current-package: 0.7.6 -->
 
-Package identity: **v0.7.6**. [Preparation and publication boundary](release-0.7.6-validation.md). The release page, not this preparation snapshot, proves publication and the external archive hash. Earlier version records below remain historical.
+[Deutsch](user-guide.md) · [English overview](../README.EN.md) · [Technical reference](../README.md)
 
-[Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](release-0.7.3-validation.md).
+**v0.7.6** · [Release](https://github.com/hindermath/spec-kit-preset-security-governance/releases/tag/v0.7.6) · [Version notes v0.7.6](release-0.7.6-validation.md) · [Earlier record v0.7.3](release-0.7.3-validation.md)
 
-The linked base-package evidence remains historical; this package includes the source corrections as a new version.
-
-[Deutsch](user-guide.md) · [Preset reference](../README.md)
-
-Historical base package **v0.7.3**. Verify the actually published version on the [release page](https://github.com/hindermath/spec-kit-preset-security-governance/releases). This guide grants no merge, release or project authority.
-
-Contents: [Start](#start) · [Example](#example) · [Terms](#terms) · [Routing](#routing) · [Troubleshooting](#help) · [References](#references)
+[Start](#start) · [Example](#example) · [Terms](#terms) · [Roles](#routing) · [Troubleshooting](#help) · [Sources](#references)
 
 <a id="start"></a>
 
-## Start and audience
+## First steps
 
-Plan and explain secure development without claiming a passed security assessment.
+Find out which security rules apply to your project.
 
-For apprentices in all four IHK IT occupations: IT specialists (application development, systems integration, data/process analysis, digital networking), IT systems electronics technicians, digitalisation management specialists and IT systems management specialists. Also for developers without specialist governance knowledge. You do not need to edit hashes or invent model IDs to ask for the next step. Ask the maintainer to check technical bindings.
+For first-year apprentices and above in all four IHK IT occupations. No Spec Kit experience is needed. A preset adds templates or rules to your project.
 
-Use an already initialized Spec Kit target repository. Read the prerequisites and installation instructions in the preset reference first; replace example paths. A template is a starter, not completed evidence. Installation adds instructions and files; it does not start a feature or grant approval.
+For IT specialists (application development, systems integration, data and process analysis, digital networking), IT systems electronics technicians, IT systems management trainees and digitalisation management trainees.
 
-Input: Describe a new HTTP API, its data and planned release.
+Open the root of your initialized Spec Kit project, the folder containing `.specify`. Check the path with `Get-Location` in PowerShell 7 or `pwd` in Bash.
 
-<a id="example"></a>
-
-## One complete example
-
-1. Describe the bounded task and existing files. Do not silently widen scope.
-2. Use the following example in the agent chat. It is a prompt, not a shell command:
-
-~~~text
-Use standard-applicability-template and asvs-verification-template for my HTTP API. Plan docs/security/asvs-verification.md and specific verification tasks. Do not run scanners yet.
-~~~
-
-3. Applicability and verification scope are explained; tasks name open tests, owners and evidence paths. Empty templates are not assessments.
-4. Check the result and recorded next action. Changes, repair, feature execution and delivery each need their applicable authority. A passing technical check is not human acceptance.
-
-Read-only installation check in the initialized target repository:
+Check the installation with these two terminal commands first. If the preset is missing, see [installation](../README.EN.md).
 
 ~~~text
 specify preset info security-governance
 specify preset resolve standard-applicability-template
 ~~~
 
-Resolve reports the selected template source; it does not fill in or execute that template.
+Expect `info` to show `security-governance` at v0.7.6. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
+
+<a id="example"></a>
+
+## Worked example
+
+An order service receives data over the network. Who may read orders? Describe how to check this. Mark any missing check as open and name the person responsible.
+
+Describe a new HTTP API, its data and planned release.
+
+Example for your AI assistant chat. Replace sample paths and use only approved data.
+
+~~~text
+Use standard-applicability-template and asvs-verification-template for my HTTP API. Plan docs/security/asvs-verification.md and specific verification tasks. Do not run scanners yet.
+~~~
+
+**Check the result**
+
+Applicability and verification scope are explained; tasks name open tests, owners and evidence paths. Empty templates are not assessments.
+
+Discuss open questions. Get the required approval before making changes or delivering work.
+
+Use `security-checklist-template` to record external tools and their
+helpers. Compare profiles, connections and side effects with the approved
+scope. Give each attempt its own `toolRunId`. An unresolved helper stays
+`Open` even after a successful retry. Never carry exceptions forward.
 
 <a id="terms"></a>
 
@@ -57,42 +62,35 @@ Resolve reports the selected template source; it does not fill in or execute tha
 - **SBOM / VEX:** Component inventory / reasoned statement about whether a known vulnerability affects the product.
 - **MSL:** Memory-safe language; it does not automatically prevent all security faults.
 
-Where the existing contract uses these values: Applicable means relevant, not passed; N/A needs a reason; Open needs the recorded next action and responsible person. This explanation adds no fields to existing schemas. Keep genuine historical evidence; never edit a hash or approval just to make a check pass.
+A checksum (hash) helps you detect changes to a file. Keep the original evidence. Where used, `Applicable` means relevant, `N/A` needs a reason and `Open` means unresolved. Record who will follow up and what they should do.
 
 <a id="routing"></a>
 
-## Stable routing and explicit actions
+## Commands and roles
 
-| Command | Declared role |
+A role describes the type of task. The table shows the assignments in [model-routing.json](../model-routing.json).
+
+| Command | Role |
 |---|---|
 | `speckit.specify` | `frontier-reasoning` |
 | `speckit.plan` | `frontier-reasoning` |
 | `speckit.tasks` | `frontier-reasoning` |
 
-Roles describe tasks, not a model name or quality guarantee. Read the actual model-routing.json contract; generic examples such as coding-review do not override a stronger command requirement. The existing autonomous runner retains the strongest overlapping role, independently of installation priority. Merely installing a role contract does not switch a live chat or configure personal profiles.
-
-A model-free script check and an agent assessment are different activities. Model calls, including model-access preflights, can consume quota even when they are read-only. No probe or provider switch is authorized by this documentation. No new dynamic-routing implementation is included.
-
-Package version, schema version and historical field test are different facts. Earlier acceptance applies only to its recorded scope and source state.
+Installation leaves the model unchanged. Where roles overlap, the autonomous workflow uses the strongest required role. Priority orders templates. Even an access check can use quota and needs separate approval.
 
 <a id="help"></a>
 
-## Troubleshooting and safe next action
+## Troubleshooting
 
 A missing scanner is not a passing test. An open legal question needs a responsible human; educational use is not a blanket exemption.
 
-If a command or template is missing, inspect preset info and the manifest below. Check the documented minimum tools and enabled installation. Resolve ambiguity with the maintainer; do not change policy, disable validators or claim an unperformed test. A safety blocker remains a blocker.
+If a command is missing, compare the installed version with the package details. Ask your mentor if unsure. Keep the checks enabled.
 
-This language/accessibility pass targets CEFR B2 and applicable WCAG 2.2 AA. Static tests do not certify that target. Screen-reader, Braille and representative-user tests not actually performed remain unverified.
-
-Use `security-checklist-template` to record external tools and their
-helpers. Compare profiles, connections and side effects with the approved
-scope. Give each attempt its own `toolRunId`. An unresolved helper stays
-`Open` even after a successful retry. Never carry exceptions forward.
+The goals are clear language at CEFR B2 and the applicable WCAG 2.2 AA criteria. Check keyboard navigation and screen reader output. List any tests you could not perform.
 
 <a id="references"></a>
 
-## Templates and deeper reference
+## Sources and templates
 
 - [`msl-applicability-template`](../templates/msl-applicability-template.md)
 - [`standard-applicability-template`](../templates/standard-applicability-template.md)
