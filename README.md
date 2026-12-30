@@ -1,6 +1,6 @@
 # Security Governance
 
-<!-- current-package: 0.7.6 -->
+<!-- current-package: 0.7.7 -->
 
 [Anleitung auf Deutsch](docs/user-guide.md) · [English overview](README.EN.md) · [English guide](docs/user-guide.EN.md)
 
@@ -10,13 +10,17 @@ Kläre, welche Sicherheitsregeln für dein Projekt gelten.
 
 ## Einstieg / Getting started
 
-**v0.7.6** · Spec Kit `>=0.8.0` · Priorität / Priority **10**
+**v0.7.7** · Spec Kit `>=0.8.0` · Priorität / Priority **10**
 
 1. Öffne den Hauptordner deines Spec-Kit-Projekts mit `.specify`. Prüfe den Pfad mit `Get-Location` in PowerShell 7 oder `pwd` in Bash.
 2. Prüfe mit `specify preset list`, was bereits installiert ist. Wenn das Preset aufgelistet ist, vergleiche die Ausgabe von `specify preset info security-governance` mit der [Paketbeschreibung](preset.yml).
 3. Fehlt das Preset, prüfe die Voraussetzungen und das freigegebene Archiv vor der [Installation](#preset-install). Ist es vorhanden, beginne mit dem [Beispiel](docs/user-guide.md#example).
 
-[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-security-governance/releases/tag/v0.7.6) · [Versionshinweise v0.7.6](docs/release-0.7.6-validation.md) · [Früherer Nachweis v0.7.3](docs/release-0.7.3-validation.md)
+[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-security-governance/releases) · [Versionshinweise v0.7.7](docs/release-0.7.7-validation.md) · [Früherer Nachweis v0.7.3](docs/release-0.7.3-validation.md)
+
+Installiere v0.7.7 erst, wenn die Version und ihr geprüftes Archiv auf der Release-Seite verfügbar sind.
+
+Install v0.7.7 only once the release page lists this version and its verified archive.
 
 **English**
 
@@ -28,7 +32,7 @@ Versionsangaben zu früheren Änderungen gelten für den jeweils genannten Stand
 
 Earlier changes apply to the versions named there. Your installation may differ from this package.
 
-Version: `0.7.6`
+Version: `0.7.7`
 Status: Veröffentlichung über die Release-Seite prüfen / verify publication on the release page
 Priority: `10`
 Requires: Spec-Kit `>=0.8.0` (uses the `wrap` and `append` composition
@@ -191,12 +195,12 @@ role.*
 
 ### Tag-ZIP nach Freigabe / Tag archive after publication
 
-Prüfe das veröffentlichte Archiv für v0.7.6 vor der Installation. Der [frühere Nachweis für v0.7.1](docs/release-0.7.1-validation.md) gilt nur für die damalige Version.
+Prüfe das veröffentlichte Archiv für v0.7.7 vor der Installation. Der [frühere Nachweis für v0.7.1](docs/release-0.7.1-validation.md) gilt nur für die damalige Version.
 
-Check the published archive for v0.7.6 before installing. The earlier record covers v0.7.1 only.
+Check the published archive for v0.7.7 before installing. The earlier record covers v0.7.1 only.
 
 ```bash
-specify preset add --from https://github.com/hindermath/spec-kit-preset-security-governance/archive/refs/tags/v0.7.6.zip --priority 10
+specify preset add --from https://github.com/hindermath/spec-kit-preset-security-governance/archive/refs/tags/v0.7.7.zip --priority 10
 specify preset info security-governance
 ```
 

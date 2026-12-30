@@ -1,10 +1,10 @@
 # Security Governance – User guide
 
-<!-- current-package: 0.7.6 -->
+<!-- current-package: 0.7.7 -->
 
 [Deutsch](user-guide.md) · [English overview](../README.EN.md) · [Technical reference](../README.md)
 
-**v0.7.6** · [Release](https://github.com/hindermath/spec-kit-preset-security-governance/releases/tag/v0.7.6) · [Version notes v0.7.6](release-0.7.6-validation.md) · [Earlier record v0.7.3](release-0.7.3-validation.md)
+**v0.7.7** · [Release](https://github.com/hindermath/spec-kit-preset-security-governance/releases) · [Version notes v0.7.7](release-0.7.7-validation.md) · [Earlier record v0.7.3](release-0.7.3-validation.md)
 
 [Start](#start) · [Example](#example) · [Terms](#terms) · [Roles](#routing) · [Troubleshooting](#help) · [Sources](#references)
 
@@ -27,7 +27,7 @@ specify preset info security-governance
 specify preset resolve standard-applicability-template
 ~~~
 
-Expect `info` to show `security-governance` at v0.7.6. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
+Expect `info` to show `security-governance` at v0.7.7. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
 
 <a id="example"></a>
 

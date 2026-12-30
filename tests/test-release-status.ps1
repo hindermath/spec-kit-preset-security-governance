@@ -107,11 +107,11 @@ $version = $fixture.publicationEvidenceVersion
 $expectedRuntimeChange = $false
 Assert-ReleaseStatus ($fixture.version -ceq $packageVersion -and [version]$version -lt [version]$packageVersion) 'explicit earlier publication record, not current-package publication'
 $preparation = Get-Content (Join-Path $root "docs/release-$packageVersion-preparation.json") -Raw | ConvertFrom-Json
-Assert-ReleaseStatus ($packageVersion -ceq '0.7.6' -and
-    $preparation.previousReleaseVersion -ceq '0.7.5' -and
-    $preparation.changeKind -ceq 'ExternalToolEvidenceContract' -and
-    $preparation.authorizationScope -ceq 'SourcePullRequestOnly' -and
-    $preparation.commandsChanged -is [bool] -and $preparation.commandsChanged) 'source-only candidate and previous release'
+Assert-ReleaseStatus ($packageVersion -ceq '0.7.7' -and
+    $preparation.previousReleaseVersion -ceq '0.7.6' -and
+    $preparation.changeKind -ceq 'DocumentationPatch' -and
+    $preparation.authorizationScope -ceq 'MergeAndSync' -and
+    $preparation.commandsChanged -is [bool] -and -not $preparation.commandsChanged) 'documentation patch and previous release'
 Assert-ReleaseStatus ($preparation.presetId -ceq $id -and $preparation.packageVersion -ceq $packageVersion -and
     $preparation.historicalPublicationVersion -ceq $version -and $preparation.candidate_status -ceq 'Prepared' -and
     $preparation.release_status -ceq 'NotEstablishedAtPreparation' -and $preparation.runtimeChanged -eq $expectedRuntimeChange -and

@@ -1,13 +1,13 @@
 {
   "id": "security-governance",
-  "version": "0.7.6",
+  "version": "0.7.7",
   "priority": 10,
   "readers": [
     "docs/user-guide.md",
     "docs/user-guide.EN.md",
     "docs/documentation-closeout.md"
   ],
-  "sourceBaseCommit": "21df666b0742d164a7f090ff5f5e3c136fef721d",
+  "sourceBaseCommit": "e50633e88a80cace0f9d452fe49f3a1958681a2a",
   "preserveHistoricalEvidence": true,
   "publicationEvidenceVersion": "0.7.3"
 }
