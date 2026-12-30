@@ -1,10 +1,10 @@
 # Security Governance – Anleitung
 
-<!-- current-package: 0.7.6 -->
+<!-- current-package: 0.7.7 -->
 
 [English](user-guide.EN.md) · [Technische Referenz](../README.md)
 
-**v0.7.6** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-security-governance/releases/tag/v0.7.6) · [Versionshinweise v0.7.6](release-0.7.6-validation.md) · [Früherer Nachweis v0.7.3](release-0.7.3-validation.md)
+**v0.7.7** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-security-governance/releases) · [Versionshinweise v0.7.7](release-0.7.7-validation.md) · [Früherer Nachweis v0.7.3](release-0.7.3-validation.md)
 
 [Start](#start) · [Beispiel](#example) · [Begriffe](#terms) · [Rollen](#routing) · [Fehlerhilfe](#help) · [Quellen](#references)
 
@@ -27,7 +27,7 @@ specify preset info security-governance
 specify preset resolve standard-applicability-template
 ~~~
 
-`info` soll `security-governance` in Version v0.7.6 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
+`info` soll `security-governance` in Version v0.7.7 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
 
 <a id="example"></a>
 

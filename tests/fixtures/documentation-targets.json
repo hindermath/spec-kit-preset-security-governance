@@ -2,59 +2,59 @@
   "purpose": "Test-only candidate documentation cohort; not an installation matrix, release claim or consumer source lock.",
   "presets": {
     "security-governance": {
-      "version": "0.7.6",
+      "version": "0.7.7",
       "priority": 10
     },
     "secure-development-assurance-governance": {
-      "version": "0.1.10",
+      "version": "0.1.13",
       "priority": 15
     },
     "architecture-governance": {
-      "version": "0.6.6",
+      "version": "0.6.8",
       "priority": 20
     },
     "isaqb-architecture-governance": {
-      "version": "0.2.6",
+      "version": "0.2.7",
       "priority": 30
     },
     "a11y-governance": {
-      "version": "0.4.7",
+      "version": "0.4.10",
       "priority": 40
     },
     "cross-platform-governance": {
-      "version": "0.2.6",
+      "version": "0.2.9",
       "priority": 50
     },
     "agent-parity-governance": {
-      "version": "0.4.6",
+      "version": "0.6.1",
       "priority": 60
     },
     "model-routing-governance": {
-      "version": "0.2.9",
+      "version": "0.3.2",
       "priority": 61
     },
     "intake-authoring-governance": {
-      "version": "0.3.13",
+      "version": "0.3.17",
       "priority": 64
     },
     "intake-review-governance": {
-      "version": "0.2.9",
+      "version": "0.2.12",
       "priority": 65
     },
     "intake-sequencing-governance": {
-      "version": "0.2.14",
+      "version": "0.4.1",
       "priority": 66
     },
     "autonomous-run-governance": {
-      "version": "0.4.12",
+      "version": "0.7.1",
       "priority": 70
     },
     "parallel-autonomous-run-governance": {
-      "version": "0.2.13",
+      "version": "0.5.1",
       "priority": 80
     },
     "project-statistics-governance": {
-      "version": "0.1.4",
+      "version": "0.1.8",
       "priority": 90
     }
   }

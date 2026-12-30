@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "presetId": "security-governance",
+  "packageVersion": "0.7.7",
+  "historicalPublicationVersion": "0.7.3",
+  "candidate_status": "Prepared",
+  "release_status": "NotEstablishedAtPreparation",
+  "sourceCommit": "e50633e88a80cace0f9d452fe49f3a1958681a2a",
+  "previousReleaseVersion": "0.7.6",
+  "externalPublicationEvidence": "https://github.com/hindermath/spec-kit-preset-security-governance/releases/tag/v0.7.7",
+  "runtimeChanged": false,
+  "generatorSchemaChanged": false,
+  "changeKind": "DocumentationPatch",
+  "authorizationReference": "Maintainer request for coordinated patch PRs and MergeAndSync. Publication is separate.",
+  "preparedAt": "2026-12-30T18:13:01.925265+00:00",
+  "commandsChanged": false,
+  "authorizationScope": "MergeAndSync"
+}
